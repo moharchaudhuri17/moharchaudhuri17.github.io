@@ -92,12 +92,48 @@ We drove to our accommodation, [Olimpo Court in San Juan](https://www.booking.co
 
 And finding parking in San Juan? An adventure in itself.
 
+### Our first taste of Puerto Rico
+
+The hotel itself turned out to be great. And right around the corner was [Los Pinos Café]({{ '/journal/food/los-pinos-cafe/' | relative_url }}), where we decided to have our first proper Puerto Rican meal.
+
+We ordered **mofongo relleno de pollo** — stuffed mashed plantain with chicken in garlic sauce — and **arroz mamposteao**, Puerto Rican seasoned rice mixed with beans and pork. And, of course, two piña coladas. How could we possibly come to Puerto Rico and not order piña coladas?
+
+Well. The mofongo wasn't good, the drinks were far too icy for my liking, and the meal overall was a very underwhelming $45, including tip.
+
+I did tip generously throughout this trip, though. I'd read about the pressure of high living costs and low wages for workers on the island, and I felt like leaving a good tip was one small thing I could do.
+
 <figure class="story-photo">
-<img src="{{ '/journal/photos/puerto-rico/first-meal.webp' | relative_url }}" alt="Two plates of Puerto Rican food: chicken mofongo and a rice dish with beans" loading="lazy">
-<figcaption>A taste of Puerto Rico.</figcaption>
+<img src="{{ '/journal/photos/puerto-rico/first-meal.webp' | relative_url }}" alt="Chicken mofongo in garlic sauce and arroz mamposteao with rice, beans and pork at Los Pinos Café" loading="lazy">
+<figcaption>Our first Puerto Rican meal: mofongo relleno de pollo and arroz mamposteao at Los Pinos Café. <a href="{{ '/journal/food/los-pinos-cafe/' | relative_url }}">Read my restaurant review.</a></figcaption>
 </figure>
 
-<p class="chapter-progress">Day 1, to be continued…</p>
+### The grocery-store expedition
+
+After lunch, we crossed the road in search of an umbrella. Why did we not bring one to an island where rain was clearly going to be part of the experience? Excellent question.
+
+We also picked up three Chobani yogurts, which somehow remained uneaten until the very last day of the trip. A 24-pack of 16-ounce water bottles for around $3.50 turned out to be a much more sensible purchase. If you have a rental car, having a stash of water on hand is such a good idea.
+
+And some soju, which I did not like.
+
+Then we headed back to the hotel for what might have been the best part of the day.
+
+### The glorious, completely unplanned nap
+
+There is something so satisfying about taking a nap at an absolutely random time when you're on vacation. No alarm, no schedule, no need to be productive.
+
+We slept until 10 PM.
+
+I woke up hungry, so we ventured out to explore the culinary wonders of San Juan once again. And where did we go?
+
+The restaurant right beside the one we'd eaten at earlier.
+
+So adventurous.
+
+Pizza and beer. Classic. And honestly, absolutely amazing. We loved it.
+
+After that, we called it a night and went back to the hotel for some proper sleep. Not the most ambitious first day in Puerto Rico, perhaps, but after the way the trip had started, it was exactly the kind of day I needed.
+
+<p class="chapter-progress">End of Day 1 · More adventures to come.</p>
 
 ## Travel notes {#travel-notes}
 
