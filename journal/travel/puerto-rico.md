@@ -125,11 +125,11 @@ We slept until 10 PM.
 
 I woke up hungry, so we ventured out to explore the culinary wonders of San Juan once again. And where did we go?
 
-The restaurant right beside the one we'd eaten at earlier.
+[Pizza e Birra]({{ '/journal/food/pizza-e-birra/' | relative_url }}), the restaurant right beside the one we'd eaten at earlier.
 
 So adventurous.
 
-Pizza and beer. Classic. And honestly, absolutely amazing. We loved it.
+Pizza and beer. Classic. And honestly, absolutely amazing. We loved it. The bill was $42.
 
 After that, we called it a night and went back to the hotel for some proper sleep. Not the most ambitious first day in Puerto Rico, perhaps, but after the way the trip had started, it was exactly the kind of day I needed.
 
