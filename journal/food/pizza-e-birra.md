@@ -17,7 +17,7 @@ permalink: /journal/food/pizza-e-birra/
 
 ## What we ordered
 
-Pizza and beer. Simple, classic and exactly what we wanted after waking up hungry from our very unplanned evening nap.
+A thin-crust, two-topping pizza with Kalamata olives and chorizo, accompanied by beer. The pizza was absolutely delicious — simple, classic and exactly what we wanted after waking up hungry from our very unplanned evening nap.
 
 ## My verdict
 

@@ -129,7 +129,7 @@ I woke up hungry, so we ventured out to explore the culinary wonders of San Juan
 
 So adventurous.
 
-Pizza and beer. Classic. And honestly, absolutely amazing. We loved it. The bill was $42.
+A thin-crust pizza with two toppings — Kalamata olives and chorizo — and beer. Classic. And honestly, absolutely amazing. Sooo good! We loved it. The bill was $42.
 
 After that, we called it a night and went back to the hotel for some proper sleep. Not the most ambitious first day in Puerto Rico, perhaps, but after the way the trip had started, it was exactly the kind of day I needed.
 
