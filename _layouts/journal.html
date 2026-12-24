@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} · Mohar Chaudhuri</title>
+<link rel="stylesheet" href="{{ '/journal/style.css' | relative_url }}">
+</head>
+<body>
+<header><div class="wrap masthead"><a class="wordmark" href="{{ '/journal/' | relative_url }}">Mohar Chaudhuri<span>Personal journal</span></a><nav aria-label="Journal"><a {% if page.section == 'travel' %}aria-current="page"{% endif %} href="{{ '/journal/travel/' | relative_url }}">Travel</a><a {% if page.section == 'food' %}aria-current="page"{% endif %} href="{{ '/journal/food/' | relative_url }}">Food</a><a {% if page.section == 'screen' %}aria-current="page"{% endif %} href="{{ '/journal/screen/' | relative_url }}">Film &amp; TV</a></nav></div></header>
+<main class="wrap">
+{% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% endif %}
+<article class="article {% if page.journal_kind %}entry{% endif %}">
+{% if page.journal_kind %}<a class="back" href="{{ '/journal/' | append: page.section | append: '/' | relative_url }}">← Back to {{ page.section | capitalize }}</a>{% endif %}
+{% if page.period %}<p class="eyebrow">{{ page.period }}</p>{% endif %}
+<h1>{{ page.title }}</h1>
+{% if page.subtitle %}<p class="lede">{{ page.subtitle }}</p>{% endif %}
+{% if page.rating %}<p class="meta">My rating: {{ page.rating }}/10</p>{% endif %}
+{% if page.city %}<p class="meta">{{ page.city }}{% if page.cuisine %} · {{ page.cuisine }}{% endif %}</p>{% endif %}
+{{ content }}
+{% if page.journal_kind == 'trip' %}
+{% assign related = site.pages | where: 'journal_kind', 'restaurant' | where: 'trip', page.trip_id %}
+{% if related.size > 0 %}<section class="related"><h2>Where I ate</h2><ul>{% for item in related %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a> — {{ item.city }}</li>{% endfor %}</ul></section>{% endif %}
+{% elsif page.journal_kind == 'restaurant' and page.trip %}
+{% assign linked_trip = site.pages | where: 'journal_kind', 'trip' | where: 'trip_id', page.trip | first %}
+{% if linked_trip %}<section class="related"><h2>Related travel chapter</h2><a href="{{ linked_trip.url | relative_url }}">{{ linked_trip.title }}</a></section>{% endif %}
+{% endif %}
+</article>
+</main><footer class="wrap">Mohar Chaudhuri · <a href="{{ '/' | relative_url }}">Main website</a></footer>
+</body></html>
