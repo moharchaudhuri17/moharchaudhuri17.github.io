@@ -6,6 +6,7 @@ section: food
 journal_kind: restaurant
 city: San Juan
 cuisine: Pizza
+tier: A
 trip: puerto-rico
 period: "2026-12"
 permalink: /journal/food/pizza-e-birra/
@@ -23,5 +24,5 @@ A thin-crust, two-topping pizza with Kalamata olives and chorizo, accompanied by
 
 We found ourselves at a restaurant right next to the one we'd visited earlier in the day. So much for adventurous dining!
 
-But this time, we loved the food. The pizza and beer were an absolutely amazing way to finish our first evening in Puerto Rico. The bill came to $42.
+But this time, we loved the food. The pizza and beer were an absolutely amazing way to finish our first evening in Puerto Rico. The bill came to $42. A solid A tier on my Puerto Rico restaurant list.
 

@@ -28,12 +28,13 @@
 <h1>{{ page.title }}</h1>
 {% if page.subtitle %}<p class="lede">{{ page.subtitle }}</p>{% endif %}
 {% endunless %}
+{% if page.tier %}<p class="meta"><span class="tier tier-{{ page.tier | downcase }}">{{ page.tier }} tier</span> Restaurant ranking</p>{% endif %}
 {% if page.rating %}<p class="meta">My rating: {{ page.rating }}/10</p>{% endif %}
 {% if page.city %}<p class="meta">{{ page.city }}{% if page.cuisine %} · {{ page.cuisine }}{% endif %}</p>{% endif %}
 {{ content }}
 {% if page.journal_kind == 'trip' %}
 {% assign related = site.pages | where: 'journal_kind', 'restaurant' | where: 'trip', page.trip_id %}
-{% if related.size > 0 %}<section class="related"><h2>Where I ate</h2><ul>{% for item in related %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a> — {{ item.city }}</li>{% endfor %}</ul></section>{% endif %}
+{% if related.size > 0 %}<section class="related"><h2>Where I ate</h2><ul>{% for item in related %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a> — {{ item.city }}{% if item.tier %} <span class="tier tier-{{ item.tier | downcase }}">{{ item.tier }} tier</span>{% endif %}</li>{% endfor %}</ul></section>{% endif %}
 {% elsif page.journal_kind == 'restaurant' and page.trip %}
 {% assign linked_trip = site.pages | where: 'journal_kind', 'trip' | where: 'trip_id', page.trip | first %}
 {% if linked_trip %}<section class="related"><h2>Related travel chapter</h2><a href="{{ linked_trip.url | relative_url }}">{{ linked_trip.title }}</a></section>{% endif %}

@@ -98,7 +98,7 @@ The hotel itself turned out to be great. And right around the corner was [Los Pi
 
 We ordered **mofongo relleno de pollo** — stuffed mashed plantain with chicken in garlic sauce — and **arroz mamposteao**, Puerto Rican seasoned rice mixed with beans and pork. And, of course, two piña coladas. How could we possibly come to Puerto Rico and not order piña coladas?
 
-Well. The mofongo wasn't good, the drinks were far too icy for my liking, and the meal overall was a very underwhelming $45, including tip.
+Well. The meal wasn't great! The mofongo wasn't good, the drinks were far too icy for my liking, and the bill came to $45 including tip. When I later ranked all the restaurants from this trip in my S/A/B/C tier list, Los Pinos ended up in **B tier**. I reserved C for the absolute worst.
 
 I did tip generously throughout this trip, though. I'd read about the pressure of high living costs and low wages for workers on the island, and I felt like leaving a good tip was one small thing I could do.
 
@@ -129,7 +129,7 @@ I woke up hungry, so we ventured out to explore the culinary wonders of San Juan
 
 So adventurous.
 
-A thin-crust pizza with two toppings — Kalamata olives and chorizo — and beer. Classic. And honestly, absolutely amazing. Sooo good! We loved it. The bill was $42.
+A thin-crust pizza with two toppings — Kalamata olives and chorizo — and beer. Classic. And honestly, absolutely amazing. Sooo good! We loved it. The bill was $42, and this one earned a solid **A tier** in my restaurant rankings.
 
 After that, we called it a night and went back to the hotel for some proper sleep. Not the most ambitious first day in Puerto Rico, perhaps, but after the way the trip had started, it was exactly the kind of day I needed.
 
@@ -147,5 +147,4 @@ After that, we called it a night and went back to the hotel for some proper slee
 <h3>Actual road-trip expenses</h3>
 <table class="cost-table"><thead><tr><th scope="col">Expense</th><th scope="col">Cost</th></tr></thead><tbody><tr><td>Rental car</td><td>$474.09</td></tr><tr><td>Gas</td><td>$56.00</td></tr><tr><td>Final car wash</td><td>$13.00</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>$543.09</td></tr></tfoot></table>
 <p style="margin-top:20px"><strong>Lesson learned:</strong> The rental bill included $103.60 for Toll Express. In hindsight, we would have reconsidered purchasing it.</p>
-<details class="receipt"><summary>View the rental receipt breakdown</summary><img src="{{ '/journal/photos/puerto-rico/rental-receipt.webp' | relative_url }}" alt="Hertz rental charge breakdown totaling $474.09, including Toll Express service of $103.60" loading="lazy"></details>
 </div>

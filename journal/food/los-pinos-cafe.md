@@ -6,6 +6,7 @@ section: food
 journal_kind: restaurant
 city: San Juan
 cuisine: Puerto Rican
+tier: B
 trip: puerto-rico
 period: "2026-12"
 cover: /journal/photos/puerto-rico/first-meal.webp
@@ -25,7 +26,7 @@ permalink: /journal/food/los-pinos-cafe/
 
 ## My verdict
 
-Right around the corner from our hotel, so it was certainly convenient. But the food and drinks weren't quite what I had hoped for, and overall the experience was rather meh.
+Right around the corner from our hotel, so it was certainly convenient. But the food and drinks weren't quite what I had hoped for, and overall the meal wasn't great. Looking back at all the restaurants we visited on the trip, I'd put Los Pinos in B tier, reserving C for the absolute worst.
 
 The bill came to $45 including tip. I was intentionally generous with tips during this trip, having read about the pressures of wages and living costs on the island.
 
