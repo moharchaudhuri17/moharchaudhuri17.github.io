@@ -8,12 +8,26 @@
 <body>
 <header><div class="wrap masthead"><a class="wordmark" href="{{ '/' | relative_url }}">Mohar Chaudhuri<span>Personal journal</span></a><nav aria-label="Journal"><a {% if page.section == 'travel' %}aria-current="page"{% endif %} href="{{ '/journal/travel/' | relative_url }}">Travel</a><a {% if page.section == 'food' %}aria-current="page"{% endif %} href="{{ '/journal/food/' | relative_url }}">Food</a><a {% if page.section == 'screen' %}aria-current="page"{% endif %} href="{{ '/journal/screen/' | relative_url }}">Film &amp; TV</a></nav></div></header>
 <main class="wrap">
-{% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% endif %}
+{% if page.journal_kind == 'trip' and page.cover %}
+<section class="trip-hero">
+<div class="trip-hero-copy">
+<a class="back" href="{{ '/journal/travel/' | relative_url }}">← All travel diaries</a>
+<p class="eyebrow">{{ page.display_period | default: page.period }}</p>
+<h1>{{ page.title }}</h1>
+{% if page.subtitle %}<p class="trip-subtitle">{{ page.subtitle }}</p>{% endif %}
+{% if page.trip_details %}<p class="trip-details">{{ page.trip_details }}</p>{% endif %}
+<div class="hero-links"><a href="#how-it-all-began">Read the story ↓</a><a href="#day-1">Day 1</a><a href="#travel-notes">Travel notes</a></div>
+</div>
+<figure class="trip-hero-photo"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% if page.cover_caption %}<figcaption>{{ page.cover_caption }}</figcaption>{% endif %}</figure>
+</section>
+{% elsif page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% endif %}
 <article class="article {% if page.journal_kind %}entry{% endif %}">
+{% unless page.journal_kind == 'trip' and page.cover %}
 {% if page.journal_kind %}<a class="back" href="{{ '/journal/' | append: page.section | append: '/' | relative_url }}">← Back to {{ page.section | capitalize }}</a>{% endif %}
 {% if page.period %}<p class="eyebrow">{{ page.period }}</p>{% endif %}
 <h1>{{ page.title }}</h1>
 {% if page.subtitle %}<p class="lede">{{ page.subtitle }}</p>{% endif %}
+{% endunless %}
 {% if page.rating %}<p class="meta">My rating: {{ page.rating }}/10</p>{% endif %}
 {% if page.city %}<p class="meta">{{ page.city }}{% if page.cuisine %} · {{ page.cuisine }}{% endif %}</p>{% endif %}
 {{ content }}
