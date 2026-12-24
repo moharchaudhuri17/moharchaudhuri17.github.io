@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="{{ '/journal/style.css' | relative_url }}">
 </head>
 <body>
-<header><div class="wrap masthead"><a class="wordmark" href="{{ '/journal/' | relative_url }}">Mohar Chaudhuri<span>Personal journal</span></a><nav aria-label="Journal"><a {% if page.section == 'travel' %}aria-current="page"{% endif %} href="{{ '/journal/travel/' | relative_url }}">Travel</a><a {% if page.section == 'food' %}aria-current="page"{% endif %} href="{{ '/journal/food/' | relative_url }}">Food</a><a {% if page.section == 'screen' %}aria-current="page"{% endif %} href="{{ '/journal/screen/' | relative_url }}">Film &amp; TV</a></nav></div></header>
+<header><div class="wrap masthead"><a class="wordmark" href="{{ '/' | relative_url }}">Mohar Chaudhuri<span>Personal journal</span></a><nav aria-label="Journal"><a {% if page.section == 'travel' %}aria-current="page"{% endif %} href="{{ '/journal/travel/' | relative_url }}">Travel</a><a {% if page.section == 'food' %}aria-current="page"{% endif %} href="{{ '/journal/food/' | relative_url }}">Food</a><a {% if page.section == 'screen' %}aria-current="page"{% endif %} href="{{ '/journal/screen/' | relative_url }}">Film &amp; TV</a></nav></div></header>
 <main class="wrap">
 {% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% endif %}
 <article class="article {% if page.journal_kind %}entry{% endif %}">
@@ -25,5 +25,5 @@
 {% if linked_trip %}<section class="related"><h2>Related travel chapter</h2><a href="{{ linked_trip.url | relative_url }}">{{ linked_trip.title }}</a></section>{% endif %}
 {% endif %}
 </article>
-</main><footer class="wrap">Mohar Chaudhuri · <a href="{{ '/' | relative_url }}">Main website</a></footer>
+</main><footer class="wrap">Mohar Chaudhuri</footer>
 </body></html>
