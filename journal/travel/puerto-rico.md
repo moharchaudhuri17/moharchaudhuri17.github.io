@@ -8,7 +8,7 @@ trip_id: puerto-rico
 period: "2026-12"
 display_period: December 16–24, 2026
 trip_details: 9 days · With Neerad
-days: [1, 2]
+days: [1, 2, 3]
 cover: /journal/photos/puerto-rico/arrival.webp
 cover_alt: Airplane window view of Puerto Rico's coastline, ocean and the city below
 cover_caption: First glimpse of Puerto Rico from the air · December 16
@@ -193,6 +193,17 @@ Not quite the light show I had planned, but certainly one worth remembering.
 
 Back in Esperanza, we found ourselves at [Lazy Jacks]({{ '/journal/food/lazy-jacks/' | relative_url }}), a wonderfully laid-back pub. Great late-night vibes and, quite possibly, the best fish and chips of the trip, washed down with beer and a piña colada. Yes, another piña colada! We absolutely loved the place. A solid **A tier**.
 
+<div class="story-gallery">
+<figure class="story-photo">
+<img src="{{ '/journal/photos/puerto-rico/lazy-jacks-neerad.webp' | relative_url }}" alt="Neerad seated at Lazy Jacks beneath colourful lights with beer and a piña colada on the table" loading="lazy">
+<figcaption>Neerad at Lazy Jacks.</figcaption>
+</figure>
+<figure class="story-photo">
+<img src="{{ '/journal/photos/puerto-rico/lazy-jacks-together.webp' | relative_url }}" alt="Mohar and Neerad together on the Esperanza waterfront at night, with Lazy Jacks illuminated behind them" loading="lazy">
+<figcaption>A little post-dinner stroll outside Lazy Jacks.</figcaption>
+</figure>
+</div>
+
 We walked back to Duffy's and finally had some time to enjoy that balcony.
 
 And then we had a visitor.
@@ -201,7 +212,60 @@ A very important, four-legged, meowing visitor.
 
 And on that delightful note, we called it a night.
 
-<p class="chapter-progress">End of Day 2 · More adventures to come.</p>
+---
+
+## Day 3 — A change of plans {#day-3}
+
+<p class="day-date">Friday, December 18, 2026</p>
+
+### Breakfast with new friends
+
+On our bioluminescent bay tour the previous evening, we had met a lovely family of four — a couple and their two little girls. The next morning, we had breakfast together and listened to stories of their adventures around Puerto Rico.
+
+They were particularly enthusiastic about the snorkelling in Culebra. So enthusiastic, in fact, that we decided we really ought to go ourselves.
+
+The only problem? We didn't have ferry tickets, and the online tickets were all sold out.
+
+We needn't have worried quite so much. Before leaving Vieques, we managed to get round-trip tickets to Culebra from the ferry ticket office. And just like that, we had a plan for the following day.
+
+### One last cocktail in Esperanza
+
+Before saying goodbye to Vieques, there was one last thing I wanted to do: have a drink at Duffy's tiki bar.
+
+A cocktail at noon. On a Friday. With absolutely nowhere to be until the ferry.
+
+What a luxury! It's the little things.
+
+<figure class="story-photo">
+<img src="{{ '/journal/photos/puerto-rico/duffys-noon-cocktail.webp' | relative_url }}" alt="A pink cocktail with a lime wedge on the bright yellow counter at Duffy's tiki bar" loading="lazy">
+<figcaption>One last cocktail before leaving Esperanza.</figcaption>
+</figure>
+
+<figure class="story-photo story-video">
+<video controls playsinline preload="metadata" aria-label="A short video of Duffy's tiki bar and the Esperanza waterfront">
+<source src="{{ '/journal/photos/puerto-rico/duffys-tiki-bar.mp4' | relative_url }}" type="video/mp4">
+Your browser does not support embedded video. <a href="{{ '/journal/photos/puerto-rico/duffys-tiki-bar.mp4' | relative_url }}">Watch the clip.</a>
+</video>
+<figcaption>A little glimpse of Duffy's tiki bar — the swing seats, the colourful Esperanza sign and that view of the sea.</figcaption>
+</figure>
+
+### Back to the mainland
+
+We took the ferry back to Ceiba, reunited with our little white Kia, and headed for Fajardo.
+
+The roads leading up to our next accommodation were a roller coaster in their own right. After a rather eventful drive, we finally arrived at our Airbnb, just below [Las Vistas Café]({{ '/journal/food/las-vistas-cafe/' | relative_url }}).
+
+The view was the main attraction here. More on that tomorrow, when we would actually sit down for breakfast at the café.
+
+### Barbecue in Fajardo
+
+For dinner, we went to [La Estación]({{ '/journal/food/la-estacion/' | relative_url }}) and ordered the barbecue meat sampler. The brisket was amazing — definitely the standout for me.
+
+We didn't linger too long that evening. We had to be up at four the next morning to catch the six o'clock ferry to Culebra.
+
+So much for a relaxing holiday!
+
+<p class="chapter-progress">End of Day 3 · More adventures to come.</p>
 
 ## Travel notes {#travel-notes}
 
