@@ -8,6 +8,7 @@ trip_id: puerto-rico
 period: "2026-12"
 display_period: December 16–24, 2026
 trip_details: 9 days · With Neerad
+days: [1, 2]
 cover: /journal/photos/puerto-rico/arrival.webp
 cover_alt: Airplane window view of Puerto Rico's coastline, ocean and the city below
 cover_caption: First glimpse of Puerto Rico from the air · December 16
@@ -131,7 +132,55 @@ A thin-crust pizza with two toppings — Kalamata olives and chorizo — and bee
 
 After that, we called it a night and went back to the hotel for some proper sleep. Not the most ambitious first day in Puerto Rico, perhaps, but after the way the trip had started, it was exactly the kind of day I needed.
 
-<p class="chapter-progress">End of Day 1 · More adventures to come.</p>
+---
+
+## Day 2 — In search of glowing waters {#day-2}
+
+<p class="day-date">Thursday, December 17, 2026</p>
+
+### From San Juan to Vieques
+
+We checked out around eleven and made our first stop at Walmart to pick up the essentials we'd somehow forgotten to pack — sunscreen, lotion and the like.
+
+And what a ride that turned out to be! Driving in San Juan requires a very particular set of skills. Indian driving skills, to be precise.
+
+We were then off to Ceiba, with a quick pit stop at Walgreens. Puerto Rico, as we were beginning to discover, has an astonishing number of Walgreens.
+
+At the ferry terminal in Ceiba, we left our little Kia behind and boarded the ferry to Vieques. The water was pristine, the ride pleasantly smooth, and the ferry itself impressively clean.
+
+Once on the island, we took a shared cab to Esperanza. And this was where I started falling for Vieques.
+
+### A balcony in Esperanza
+
+We had booked our Airbnb at [Duffy's](https://www.google.com/maps/place/Duffy's+Esperanza/@18.0953642,-65.4734962,17z), right on the waterfront, with a balcony looking out over Esperanza. You really couldn't beat that location.
+
+As much as I wanted to linger there, we had somewhere to be at seven. We checked in and hurried off for an early dinner at [Rancho Choli]({{ '/journal/food/rancho-choli/' | relative_url }}).
+
+Rice, beans and fried pork. Nothing elaborate, just wonderfully homely food served in a rustic little setting. After our rather disappointing introduction to Puerto Rican cuisine in San Juan, this was such a welcome change. A definite **A tier**.
+
+### Kayaking in Mosquito Bay
+
+One of the things I had been particularly excited about was the bioluminescent bay.
+
+Puerto Rico is home to three of the five bioluminescent bays commonly cited around the world: Laguna Grande in Fajardo, La Parguera in Lajas, and Mosquito Bay in Vieques. The water owes its glow to tiny organisms called dinoflagellates. Disturb the water with a paddle or your hand, and these organisms can briefly give off light through a chemical reaction. Mosquito Bay is renowned for the intensity of this phenomenon. ([More about Puerto Rico's bio bays](https://www.discoverpuertorico.com/bio-bays).)
+
+At seven, we set off on our kayaking tour. There was quite a bit of moonlight that evening — not ideal for seeing bioluminescence, which is much easier to appreciate on a dark night.
+
+We did catch glimpses of the glow as we paddled, just not the spectacular display I had imagined. Still, there we were, kayaking through Mosquito Bay at night. Not a bad way to spend a Thursday!
+
+### Fish and chips, and an unexpected visitor
+
+Back in Esperanza, we found ourselves at [Lazy Jacks]({{ '/journal/food/lazy-jacks/' | relative_url }}), a wonderfully laid-back pub. Great late-night vibes and, quite possibly, the best fish and chips of the trip. We absolutely loved the place.
+
+We walked back to Duffy's and finally had some time to enjoy that balcony.
+
+And then we had a visitor.
+
+A very important, four-legged, meowing visitor.
+
+And on that delightful note, we called it a night.
+
+<p class="chapter-progress">End of Day 2 · More adventures to come.</p>
 
 ## Travel notes {#travel-notes}
 
