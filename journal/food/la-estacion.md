@@ -6,6 +6,7 @@ section: food
 journal_kind: restaurant
 city: Fajardo
 cuisine: Barbecue
+tier: S
 trip: puerto-rico
 period: "2026-12"
 permalink: /journal/food/la-estacion/
@@ -21,4 +22,4 @@ A barbecue meat sampler.
 
 ## My verdict
 
-The brisket was amazing and my favourite part of the meal. We came here for dinner after arriving in Fajardo from Vieques, before an early start for Culebra the next morning.
+The brisket was amazing and my favourite part of the meal. An exceptional meal and a well-deserved S tier. We came here for dinner after arriving in Fajardo from Vieques, before an early start for Culebra the next morning.

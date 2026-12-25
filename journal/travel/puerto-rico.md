@@ -259,7 +259,7 @@ The view was the main attraction here. More on that tomorrow, when we would actu
 
 ### Barbecue in Fajardo
 
-For dinner, we went to [La Estación]({{ '/journal/food/la-estacion/' | relative_url }}) and ordered the barbecue meat sampler. The brisket was amazing — definitely the standout for me.
+For dinner, we went to [La Estación]({{ '/journal/food/la-estacion/' | relative_url }}) and ordered the barbecue meat sampler. The brisket was amazing — definitely the standout for me. La Estación earned a well-deserved **S tier**.
 
 We didn't linger too long that evening. We had to be up at four the next morning to catch the six o'clock ferry to Culebra.
 
