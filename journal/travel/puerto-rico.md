@@ -166,7 +166,18 @@ Puerto Rico is home to three of the five bioluminescent bays commonly cited arou
 
 At seven, we set off on our kayaking tour. There was quite a bit of moonlight that evening — not ideal for seeing bioluminescence, which is much easier to appreciate on a dark night.
 
-We did catch glimpses of the glow as we paddled, just not the spectacular display I had imagined. Still, there we were, kayaking through Mosquito Bay at night. Not a bad way to spend a Thursday!
+This was the vision I had in my head: a kayak gliding through the darkness, leaving trails of electric blue in its wake.
+
+<figure class="story-photo">
+<img src="{{ '/journal/photos/puerto-rico/mosquito-bay-vision.webp' | relative_url }}" alt="Reference image of a kayak beneath a star-filled sky, with blue bioluminescent trails in the water" loading="lazy">
+<figcaption>What I had imagined Mosquito Bay would look like. This is a reference image, not a photograph from our trip.</figcaption>
+</figure>
+
+Reality was a little different. We caught occasional glimpses of bioluminescence as we paddled, but nowhere near the spectacular display I had been hoping for.
+
+The sky, on the other hand, was incredible. We could see so many stars, including Orion and the Seven Sisters (the Pleiades). I'd gone there to look at the water and ended up spending much of the evening looking up.
+
+Not quite the light show I had planned, but certainly one worth remembering.
 
 ### Fish and chips, and an unexpected visitor
 
