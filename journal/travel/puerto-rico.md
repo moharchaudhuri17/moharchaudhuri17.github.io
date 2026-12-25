@@ -191,7 +191,7 @@ Not quite the light show I had planned, but certainly one worth remembering.
 
 ### Fish and chips, and an unexpected visitor
 
-Back in Esperanza, we found ourselves at [Lazy Jacks]({{ '/journal/food/lazy-jacks/' | relative_url }}), a wonderfully laid-back pub. Great late-night vibes and, quite possibly, the best fish and chips of the trip. We absolutely loved the place.
+Back in Esperanza, we found ourselves at [Lazy Jacks]({{ '/journal/food/lazy-jacks/' | relative_url }}), a wonderfully laid-back pub. Great late-night vibes and, quite possibly, the best fish and chips of the trip, washed down with beer and a piña colada. Yes, another piña colada! We absolutely loved the place. A solid **A tier**.
 
 We walked back to Duffy's and finally had some time to enjoy that balcony.
 

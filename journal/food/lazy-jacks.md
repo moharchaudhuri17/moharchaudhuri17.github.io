@@ -6,6 +6,7 @@ section: food
 journal_kind: restaurant
 city: "Esperanza, Vieques"
 cuisine: Pub food
+tier: A
 trip: puerto-rico
 period: "2026-12"
 permalink: /journal/food/lazy-jacks/
@@ -17,8 +18,8 @@ permalink: /journal/food/lazy-jacks/
 
 ## What we ordered
 
-Fish and chips — absolutely delicious!
+Fish and chips — absolutely delicious! We also had beer and a piña colada.
 
 ## My verdict
 
-We came here after kayaking in Mosquito Bay. The late-night pub atmosphere was wonderfully laid-back, and the fish and chips were a highlight. I loved the vibe as much as the food.
+We came here after kayaking in Mosquito Bay. The late-night pub atmosphere was wonderfully laid-back, and the fish and chips were a highlight. I loved the vibe as much as the food. A solid A tier.
