@@ -154,6 +154,16 @@ Once on the island, we took a shared cab to Esperanza. And this was where I star
 
 We had booked our Airbnb at [Duffy's](https://www.google.com/maps/place/Duffy's+Esperanza/@18.0953642,-65.4734962,17z), right on the waterfront, with a balcony looking out over Esperanza. You really couldn't beat that location.
 
+<figure class="story-photo">
+<img src="{{ '/journal/photos/puerto-rico/duffys-balcony.webp' | relative_url }}" alt="Two green chairs on a balcony overlooking the sparkling sea and sailboats in Esperanza" loading="lazy">
+<figcaption>The view from Duffy's balcony, overlooking Esperanza.</figcaption>
+</figure>
+
+<figure class="story-photo">
+<img src="{{ '/journal/photos/puerto-rico/duffys-esperanza.webp' | relative_url }}" alt="Duffy's Esperanza waterfront storefront, with a man holding up two lobsters" loading="lazy">
+<figcaption>Duffy's Esperanza, the waterfront spot where we stayed.</figcaption>
+</figure>
+
 As much as I wanted to linger there, we had somewhere to be at seven. We checked in and hurried off for an early dinner at [Rancho Choli]({{ '/journal/food/rancho-choli/' | relative_url }}).
 
 Rice, beans and fried pork. Nothing elaborate, just wonderfully homely food served in a rustic little setting. After our rather disappointing introduction to Puerto Rican cuisine in San Juan, this was such a welcome change. A definite **A tier**.
