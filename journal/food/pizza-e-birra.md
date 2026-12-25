@@ -12,7 +12,7 @@ period: "2026-12"
 permalink: /journal/food/pizza-e-birra/
 ---
 
-<p class="meta">December 16, 2026 · San Juan · $42 for two</p>
+<p class="meta">December 16, 2026 · San Juan</p>
 
 [Find Pizza e Birra on Google Maps](https://www.google.com/maps/place/Pizza+e+Birra/@18.4565108,-66.0846239,18z)
 
@@ -24,5 +24,5 @@ A thin-crust, two-topping pizza with Kalamata olives and chorizo, accompanied by
 
 We found ourselves at a restaurant right next to the one we'd visited earlier in the day. So much for adventurous dining!
 
-But this time, we loved the food. The pizza and beer were an absolutely amazing way to finish our first evening in Puerto Rico. The bill came to $42. A solid A tier on my Puerto Rico restaurant list.
+But this time, we loved the food. The pizza and beer were an absolutely amazing way to finish our first evening in Puerto Rico. A solid A tier on my Puerto Rico restaurant list.
 

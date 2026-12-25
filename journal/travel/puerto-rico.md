@@ -38,7 +38,7 @@ The options were Florida or Puerto Rico. We had already been to Key West in Augu
 
 Puerto Rico it was.
 
-After two or three days of obsessively checking flight prices, I found a ridiculously cheap $178 round-trip fare.
+After two or three days of obsessively checking flights, I finally found a deal too good to pass up.
 
 And zoooom! Everything else followed.
 
@@ -58,19 +58,17 @@ No bags packed. No complete itinerary. Hotels and tours booked for only the firs
 
 For someone who usually overanalyzes every single decision, this was unusually spontaneous.
 
-### The art of saving $70
+### A very early start
 
-Of course, the cheap flights were from Baltimore, not Washington. And before anyone asks — it was JetBlue, not Frontier!
+Our flights were from Baltimore, not Washington. And before anyone asks — it was JetBlue, not Frontier!
 
 At 4 AM, I drove to Shantanu's place, dropped off my car, and he kindly drove us to BWI.
 
-All this to save roughly $70 on an airport ride from McLean.
-
-Being cheap helps. Having amazing friends helps even more.
+A friend willing to drive you to the airport at that hour is a very good friend indeed.
 
 Our flight was on time, and Neerad and I got to sit together. Strangely enough, this was our very first flight together since we started dating in May 2024. After so many other firsts, somehow this one had taken us more than two years.
 
-A layover in Fort Lauderdale, two surprisingly juicy burger sliders for $10, and we were finally on our way to San Juan.
+A layover in Fort Lauderdale, two surprisingly juicy burger sliders, and we were finally on our way to San Juan.
 
 ### Hello, Puerto Rico!
 
@@ -80,7 +78,7 @@ The view while landing was dreamy. The enormous expanse of blue, the coastline, 
 
 At San Juan airport, we picked up our Hertz rental and, once again, fell into the rental-car toll-pass trap.
 
-We would only realize later how unnecessary that expensive add-on was for our trip.
+We would only realize later how unnecessary that add-on was for our trip.
 
 And our glamorous vehicle for the next nine days?
 
@@ -88,7 +86,7 @@ And our glamorous vehicle for the next nine days?
 
 Not exactly the car of my dreams. Its ground clearance, however, would eventually come in handy. More on that later.
 
-We drove to our accommodation, [Olimpo Court in San Juan](https://www.booking.com/hotel/pr/olimpo-court-san-juan2.html). At approximately $113 a night, plus $15 for parking, it was our first home on the island.
+We drove to our accommodation, [Olimpo Court in San Juan](https://www.booking.com/hotel/pr/olimpo-court-san-juan2.html). It was our first home on the island.
 
 And finding parking in San Juan? An adventure in itself.
 
@@ -98,7 +96,7 @@ The hotel itself turned out to be great. And right around the corner was [Los Pi
 
 We ordered **mofongo relleno de pollo** — stuffed mashed plantain with chicken in garlic sauce — and **arroz mamposteao**, Puerto Rican seasoned rice mixed with beans and pork. And, of course, two piña coladas. How could we possibly come to Puerto Rico and not order piña coladas?
 
-Well. The meal wasn't great! The mofongo wasn't good, the drinks were far too icy for my liking, and the bill came to $45 including tip. When I later ranked all the restaurants from this trip in my S/A/B/C tier list, Los Pinos ended up in **B tier**. I reserved C for the absolute worst.
+Well. The meal wasn't great! The mofongo wasn't good, and the drinks were far too icy for my liking. When I later ranked all the restaurants from this trip in my S/A/B/C tier list, Los Pinos ended up in **B tier**. I reserved C for the absolute worst.
 
 I did tip generously throughout this trip, though. I'd read about the pressure of high living costs and low wages for workers on the island, and I felt like leaving a good tip was one small thing I could do.
 
@@ -111,7 +109,7 @@ I did tip generously throughout this trip, though. I'd read about the pressure o
 
 After lunch, we crossed the road in search of an umbrella. Why did we not bring one to an island where rain was clearly going to be part of the experience? Excellent question.
 
-We also picked up three Chobani yogurts, which somehow remained uneaten until the very last day of the trip. A 24-pack of 16-ounce water bottles for around $3.50 turned out to be a much more sensible purchase. If you have a rental car, having a stash of water on hand is such a good idea.
+We also picked up three Chobani yogurts, which somehow remained uneaten until the very last day of the trip. A 24-pack of water bottles turned out to be a much more sensible purchase. If you have a rental car, having a stash of water on hand is such a good idea.
 
 And some soju, which I did not like.
 
@@ -129,7 +127,7 @@ I woke up hungry, so we ventured out to explore the culinary wonders of San Juan
 
 So adventurous.
 
-A thin-crust pizza with two toppings — Kalamata olives and chorizo — and beer. Classic. And honestly, absolutely amazing. Sooo good! We loved it. The bill was $42, and this one earned a solid **A tier** in my restaurant rankings.
+A thin-crust pizza with two toppings — Kalamata olives and chorizo — and beer. Classic. And honestly, absolutely amazing. Sooo good! We loved it. This one earned a solid **A tier** in my restaurant rankings.
 
 After that, we called it a night and went back to the hotel for some proper sleep. Not the most ambitious first day in Puerto Rico, perhaps, but after the way the trip had started, it was exactly the kind of day I needed.
 
@@ -138,13 +136,5 @@ After that, we called it a night and went back to the hotel for some proper slee
 ## Travel notes {#travel-notes}
 
 <div class="travel-notes">
-<div class="expense-grid">
-<div><span>Round-trip fare</span><strong>$178</strong></div>
-<div><span>Hertz rental, including fees and taxes</span><strong>$474.09</strong></div>
-<div><span>San Juan accommodation</span><strong>~$113/night</strong></div>
-<div><span>Hotel parking</span><strong>$15</strong></div>
-</div>
-<h3>Actual road-trip expenses</h3>
-<table class="cost-table"><thead><tr><th scope="col">Expense</th><th scope="col">Cost</th></tr></thead><tbody><tr><td>Rental car</td><td>$474.09</td></tr><tr><td>Gas</td><td>$56.00</td></tr><tr><td>Final car wash</td><td>$13.00</td></tr></tbody><tfoot><tr><th scope="row">Total</th><td>$543.09</td></tr></tfoot></table>
-<p style="margin-top:20px"><strong>Lesson learned:</strong> The rental bill included $103.60 for Toll Express. In hindsight, we would have reconsidered purchasing it.</p>
+<p><strong>Our overall trip cost:</strong> Approximately $3,000 for two people, for nine days in Puerto Rico.</p>
 </div>
